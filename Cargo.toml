@@ -1,0 +1,14 @@
+[package]
+name = "rustcanvas-chrome"
+version = "0.1.0"
+edition = "2021"
+description = "iOS-style screen chrome for rustcanvas apps: navigation bars, large title, glass tab bar, parallax list"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/trmquang93/rustcanvas-chrome"
+readme = "README.md"
+keywords = ["rustcanvas", "navigation", "tabbar", "parallax", "ui"]
+categories = ["gui"]
+include = ["src/**", "tests/**", "README.md", "CHANGELOG.md", "Cargo.toml", "LICENSE-MIT", "LICENSE-APACHE"]
+
+[dependencies]
+rustcanvas = "0.2"
